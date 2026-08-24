@@ -1,0 +1,70 @@
+WATER/ENERGY CONSUMPTION, GOLF COURSES, AND MIDDLE CLASS JOBS
+    
+### Resource Consumption: Water, Energy, and Labor
+
+My perception of things: the first major controversial topic surrounding data centers is resource consumption: specifically water, energy, and skilled labor. I do not think enough people are talking about the third one, but let me first address water and energy.
+
+Writing this in the third quarter of 2026, there are some critical global events unfolding. For one, we have ongoing conflicts and tensions in the Middle East. Access to waterways in the Red and Persian Seas remains limited and fraught with peril, keeping per-barrel oil costs artificially high. These prices reflect the world's real-time access/costs to oil.
+
+Whatever the geopolitical reasons for this limited access, the core takeaway for this article is simple: **data centers rely on fossil fuels for roughly 56% to 60% of the electricity they consume.**
+
+Restricted access to fossil fuels is an issue even when there are no immediate shortages in sight. The minds that design and build data centers should be constantly running risk analyses on energy cost i.e. fuel supply. The name of the game is efficiency. Every leader in the data center space should be asking the same question:”How can we make these facilities more efficient?”
+
+This is where “nuclear energy” becomes the ultimate buzzword. Until we invent some fictitious, miraculous alloy or alternative computing material, nuclear power stands out as a very real, viable alternative for powering colossal AI Gigastructures. To keep this article concise, “I am presenting nuclear as the primary immediate alternative to fossil fuels.”
+
+---
+
+### Water Consumption: The Shocking Numbers … Golf Courses
+
+When I deep-dived into this topic—even without scratching too far below the surface—the numbers genuinely shocked me. I encourage anyone reading this to double-check my figures.
+
+The volume of water consumed by data centers is staggering. On average, water-cooled facilities require roughly “1,000 gallons of water for every megawatt-hour (MWh) of energy consumed.” Traditional hyperscalers (I am not speaking of full AI Gigastructures) regularly pull 100+ MW of power. Do the math, and that number is still conservative compared to what upcoming AI Gigastructures are projected to draw.
+
+Even if you halve that consumption number to account for modern efficiency upgrades, the scale remains hard to comprehend. However, let me introduce you to Golf Courses. 
+
+Consider this: Arizona is home to roughly 400 golf courses. Combined, irrigation for these courses requires approximately “122 million gallons of water per day” (using a mix of groundwater, surface water, and reclaimed wastewater).
+
+If a single 10-million-square-foot AI Gigastructure data center consumes **34 to 57 million gallons of water a day**, that single building would consume roughly **30% to 45% of the water used by every single golf course in the entire state of Arizona combined.**
+
+Now ask yourself objectively: which of the two—golf courses or AI data centers—provides greater value to society?
+
+* How accessible are golf courses to the public versus AI?
+* Can golf courses provide solutions and enhancements to the broader human experience?
+* Do golf courses offer benefits to human existence that rival what AI promises?
+
+That is truly your question to answer. Just remember to answer it for the collective good, rather than personal predilection toward golf or AI. Ponder that point or not, I will leave it there.
+
+(Note: Since drafting this, Arizona has been subjected to Tier 1 water shortages from the Colorado River. Look up the August 21, 2026 restrictions, and remember that golf courses fall under municipal water use category.)
+
+---
+
+### Talent and Labor: What Happens After the Boom?
+
+When the construction boom ends and the’ inclination is flattening’, what comes next?
+
+Modularization will inevitably streamline repairs and maintenance. Furthermore, automated systems will likely be built directly into the equation of making things more efficient. For the workforce currently manning data centers, the rise of automated machines will be your successor. They work continuously, master repetition, and do not need sleep or PTO. The future maintenance of these facilities won't require the same human hands that built nor manned them.
+
+This shift mirrors historical economic transition: when World War II ended, there was potential friction. Supply chains had to catch up, inflation spiked, and 12 million returning GIs needed civilian jobs. The war-time homefront workforce shifted dramatically as women, older workers, and youth transitioned out of wartime industrial roles back to domestic life, retirement, or school, respectively. For those 12 million returning soldiers, the G.I. Bill, stipends, and a booming consumer economy provided a landing pad and a place where they belonged. It was fundamentally one of the greatest economic transitions in world history—not without bumps,  but leading to decades of national prosperity.
+
+However, the reality of our upcoming AI transition will not be so smooth or "Truman-esque." Unless there is a deliberate policy decision to build and maintain infrastructure without total AI automation, we are looking at an economic disruption and abruption in every sense of the word.
+
+This brings me to the concept of **Universal Basic Income (UBI)**—an idea popularized by figures like Andrew Yang. Just as returning GIs received stipends to reintegrate into society, there may soon be a need to support the broader workforce as we establish a new ~~order~~  way of doing things.
+
+---
+
+### The Writing on the Wall
+
+Take a gander at automated machines in their infancy:
+
+* World Humanoid  Robot Games:Autonomous running robots
+* Automated traffic control systems
+* Manual semi-trailer movers
+* Automated airplane cockpits
+
+
+These are examples that moved me—things that made me think aloud and see a clear window into where we are heading. We all have seen videos or links that demonstrate this trend, but these examples are cogent reminders  to me,  highlighting the writing on the wall.
+What comes next after saturation isn't just an infrastructure shift; it is a fundamental shift in human labor. We are moving into a world where the tools we are developing to make things easier will make us(or middle class jobs) obsolete. In my opinion, this fundamental shift in labor is going to affect blue- and white-collar jobs alike—the erudite and Luddites in the exact same way. In theory, with AI, you have at your beck and call, tokens permitting, a PhD-level professor 24 hours a day, 7 days a week. People are now questioning the reason to incur debt on scholastic endeavors beyond high school to learn something that you can ostensibly learn for free. In the link above, you see warehouse personnel moving around huge semi-trailers with a powered trailer spotter. We are automating semi-trucks, and as infrastructure is revised, we are going to use automated trailer spotters to remove humans from the equation of grunt work.They already have robot janitors in at Walmart.
+I will confess I am conflating data centers with AI. I have not addressed AI specifically, but the basic reason, in my opinion, that data centers are being built is to foster the development of AI. So, laboring under this opinion, I will say this to connect the dots where I have made tenuous, if not blatant, connections between data centers and AI: the building of data centers is part of the new arms race to build and develop AI. Increasingly, NPUs (Neural Processing Units) are being installed in data centers alongside or instead of GPUs (Graphics Processing Units). The use of NPUs represents a direct development in processing neural networks, which comes at a lower cost compared to GPUs. GPUs accelerated the compute power of AI training, but NPUs were specifically designed for it.
+I have two more controversies but I have already gone far longer than I intended.  I prefer to make this article the penultimate article in my series to be no longer than intended. 
+
+
